@@ -3,11 +3,11 @@
 #### Testing and Learning
 
 - circuito.io: https://www.circuito.io/app
-![circuito_io](docs/images/circuito_io.PNG)
+![circuito_io](https://raw.githubusercontent.com/eduardomioto/iot/main/docs/images//circuito_io.PNG)
 
 - tinkercad: https://www.tinkercad.com/dashboard?type=circuits&collection=designs
 
-![tinkercad](docs/images/tinkercad.PNG)
+![tinkercad](https://raw.githubusercontent.com/eduardomioto/iot/main/docs/images//tinkercad.PNG)
 
 ### Troubleshooting
 
@@ -17,7 +17,7 @@
 ### 3D Modeling
 
 - library.io: https://library.io/
-![library_io](docs/images/library_io.png)
+![library_io](https://raw.githubusercontent.com/eduardomioto/iot/main/docs/images/library_io.png)
 
 ### References 
 
@@ -38,4 +38,4 @@
 
 - https://thingspeak.com/
 - Public (example): https://thingspeak.com/channels/1421072
-![thingspeak](docs/images/thingspeak.PNG)
+![thingspeak](https://raw.githubusercontent.com/eduardomioto/iot/main/docs/images//thingspeak.PNG)
