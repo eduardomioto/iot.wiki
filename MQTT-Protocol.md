@@ -35,7 +35,7 @@ USER: admin
 PASS: public
 ```
 
-![Dashboard](docs/images/mq_dashboard.PNG)
+![Dashboard](https://raw.githubusercontent.com/eduardomioto/iot/main/docs/images/mq_dashboard.PNG)
 
 ### MQTT - Cloud-Based
 
