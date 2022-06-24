@@ -1,5 +1,3 @@
-# Getting Started
-
 # iot
 
 - [Home](https://github.com/eduardomioto/iot)
